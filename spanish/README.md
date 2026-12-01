@@ -2,6 +2,7 @@
 
 ## Inbox
 
++ [CiviqPass](https://civiqpass.com/?utm_source=github-melling&utm_medium=directory) - free CCSE mock exam, years-and-exams checker and documents guide for Spanish nationality, quoting the official text (Arabic, French, English)
 + https://www.reddit.com/r/learnspanish/comments/5wcyb2/a_little_cheat_sheet_i_made_on_the_100_most/
 + [University of Victoria](http://web.uvic.ca/hrd/span100/index.htm)
 + http://frequencylists.blogspot.com.br/2015/08/the-1000-most-frequently-used-spanish.html
