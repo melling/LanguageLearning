@@ -2,6 +2,7 @@
 
 ## Inbox
 
++ [Hexaciv](https://hexaciv.com/?utm_source=github-melling&utm_medium=directory) - free 40-question French civic exam mock corrected in French, English or Arabic, residence-permit and naturalisation guides
 + https://www.reddit.com/r/languagelearning/comments/5apid5/best_free_sources_for_learning_french/
 + http://www.reddit.com/r/languagelearning/comments/2y3gqs/for_those_learning_french_online_links_for_first/
 + http://www.reddit.com/r/learnfrench/comments/2wcht4/les_membres_de_la_famille/
