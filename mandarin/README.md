@@ -20,6 +20,10 @@
 + https://resources.allsetlearning.com/chinese/grammar/
 + https://findchinesename.com - FindChineseName: native-style Chinese names (not transliterations) with pinyin and meaning
 + 
+## Games
+
++ [Hanzi Playground](https://hanziplayground.com) - Free browser games for learning Chinese characters: Pac-Man-style "eat the character" game, stroke order practice, radicals, and listening drills. No signup.
+
 ## Colors
 
 + https://www.reddit.com/r/Chinese/comments/4hy7g4/chinese_colour_wheel_i_made/
