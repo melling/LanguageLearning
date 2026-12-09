@@ -29,3 +29,4 @@
 + http://www.reddit.com/r/learnspanish/comments/2xfdmk/need_translation_of_a_few_uncommon_words_tennis
 + http://howlearnspanish.com/newsletter
 + [CCSE Test](https://ccse-test.com) - free practice for the CCSE Spanish citizenship exam: all 300 official 2026 questions, mock exams and explanations
++ [Iris Spanish](https://irisidiomas.com/spanish/) - free YouTube series with the Spanish of specific jobs (nurse, clinic front desk, customer service, teacher, construction, hotel, police, paramedic and more), every phrase translated and practiced out loud. Beginner (A2).
