@@ -19,6 +19,7 @@
 + http://www.reddit.com/r/ChineseLanguage/comments/3ah7xv/using_the_kindle_to_learn_chinese_effectively_how
 + https://resources.allsetlearning.com/chinese/grammar/
 + https://findchinesename.com - FindChineseName: native-style Chinese names (not transliterations) with pinyin and meaning
++ [HSKTest](https://www.hsktest.online/diagnostic/hsk-2) - Free, no-login HSK 2 reading practice with answer explanations and seven-day progress saved in the same browser (unofficial).
 + 
 ## Colors
 
