@@ -26,6 +26,7 @@
 + http://www.nytimes.com/2014/07/20/travel/inventive-cheaper-tools-for-learning-a-language.html?_r=1
 + http://www.reddit.com/r/languagelearning/comments/2wzvgb/beginning_anki_user/
 + http://lang-8.com
++ [Lingo Arena](https://lingo-arena.com) – AI language-learning app for English (CEFR A1–C2), and also for French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice.
 
 ## Resources
 
