@@ -29,3 +29,4 @@
 + http://www.reddit.com/r/learnspanish/comments/2xfdmk/need_translation_of_a_few_uncommon_words_tennis
 + http://howlearnspanish.com/newsletter
 + [CCSE Test](https://ccse-test.com) - free practice for the CCSE Spanish citizenship exam: all 300 official 2026 questions, mock exams and explanations
++ [Reading in Spanish](https://readinginspanish.com) - free reading practice from A1 to B2: graded texts with word meanings, an English version and questions, plus short stories, legends and public-domain books as EPUB and PDF. No sign-up.
