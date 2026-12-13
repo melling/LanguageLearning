@@ -25,3 +25,5 @@
 + https://www.reddit.com/r/Chinese/comments/4hy7g4/chinese_colour_wheel_i_made/
 
 + [Chinese Proverbs Hub](https://www.chineseproverbshub.com/) - 726+ Chinese proverbs, idioms (chengyu) and classical quotes with characters, pinyin, English meanings and origin stories. Browse by topic or A–Z.
+
++ [HSK Prep](https://hsk3prep.com/) - HSK 3.0 word lists for levels 1-9 with checked pinyin and English, free CSV and Anki downloads, flashcards and mock tests. HSK 1-2 and one full HSK 3 practice paper are free.
