@@ -44,6 +44,7 @@
 ## General Language Learning
 
 - https://drive.google.com/file/d/1JCHkqVoX598Ob_111khrGoJ5cpeh_ahU/view
+- [Hibota](https://hibota.com/) - Browser extension that shows two subtitles at once on 200+ video and TV sites, including Netflix and YouTube. Free without limit where the site has both languages; AI translation and word lookups have a daily free allowance.
 
 ### Spaced Repetition
 
