@@ -30,6 +30,7 @@
 ## Resources
 
 - http://www.theguardian.com/education/2015/feb/09/top-podcasts-learning-language-german-japanese
+- [PolyglotScout](https://polyglotscout.com/) - Directory of language-learning podcasts, YouTube channels, graded readers, apps and courses for 12 languages, sorted by CEFR level.
 
 ## Anki
 
