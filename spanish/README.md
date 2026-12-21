@@ -16,6 +16,7 @@
 + http://www.reddit.com/r/learnspanish/comments/3ae75u/spanish_grammar_review_for_advanced
 + http://www.reddit.com/r/learnspanish/comments/3ales0/what_is_the_difference_between_caminar_and_andar
 + [Vozelu](https://vozelu.com) - Spanish you type from memory into real sentences read out loud by native speakers, with a spaced repetition schedule built from your answers. You can also practice reading, dialogues and grammar. Free.
++ [Melingva](https://melingva.com/learn/spanish) - Spanish vocabulary in real-life sentences: you type the missing word, hear the sentence and review it with spaced repetition. Words are ordered by frequency, with a placement test to skip the ones you know. Free with a daily limit on new words, paid plan available ([App Store](https://apps.apple.com/app/id6814584582), [Google Play](https://play.google.com/store/apps/details?id=com.melingva.app)).
 
 ## In Spanish
 
