@@ -16,7 +16,7 @@
 + http://www.reddit.com/r/learnspanish/comments/3ae75u/spanish_grammar_review_for_advanced
 + http://www.reddit.com/r/learnspanish/comments/3ales0/what_is_the_difference_between_caminar_and_andar
 + [Vozelu](https://vozelu.com) - Spanish you type from memory into real sentences read out loud by native speakers, with a spaced repetition schedule built from your answers. You can also practice reading, dialogues and grammar. Free.
-+ [Pultonaut](https://pultonaut.app/en/tv/spain/) - Free live TV in the browser, no sign-up: about 1,100 Spanish-language channels from Spain and Latin America (general TV, news, music), plus radio. Listening practice with real broadcasts.
++ [Pultonaut](https://pultonaut.app/en/tv/spain/) - Free live TV in the browser, no sign-up: about 130 channels from Spain, and Spanish-language TV from Latin America in the same player, plus radio. Listening practice with real broadcasts.
 
 ## In Spanish
 
