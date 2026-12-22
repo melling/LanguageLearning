@@ -44,6 +44,7 @@
 ## General Language Learning
 
 - https://drive.google.com/file/d/1JCHkqVoX598Ob_111khrGoJ5cpeh_ahU/view
+- [bibooks](https://bibooks.org/languages) - Library of about 1,000 bilingual audiobooks in about 50 languages: each sentence is paired with its translation, both are narrated and the text follows along. Free to read and listen to; paid plans for making your own audiobooks.
 
 ### Spaced Repetition
 
