@@ -30,7 +30,7 @@
 ## Resources
 
 - http://www.theguardian.com/education/2015/feb/09/top-podcasts-learning-language-german-japanese
-- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-transcript-generator) - Paste a YouTube link to get the video's transcript with timestamps in any of its caption languages, or translate the captions. Useful for reading along with native-speaker videos in the language you're learning.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-transcript-generator) - Paste a YouTube link to get the video's transcript with timestamps in any of its caption languages. Useful for reading along with native-speaker videos in the language you're learning.
 
 ## Anki
 
