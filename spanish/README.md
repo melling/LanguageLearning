@@ -29,3 +29,4 @@
 + http://www.reddit.com/r/learnspanish/comments/2xfdmk/need_translation_of_a_few_uncommon_words_tennis
 + http://howlearnspanish.com/newsletter
 + [CCSE Test](https://ccse-test.com) - free practice for the CCSE Spanish citizenship exam: all 300 official 2026 questions, mock exams and explanations
++ [Quizoly Spanish vocabulary quiz (beginner)](https://quizoly.com/en/quiz/spanish-vocabulary-beginner) - 30 multiple choice questions on everyday nouns, with an answer key giving the article, gender and plural of each word (el día, el agua). No account needed.
