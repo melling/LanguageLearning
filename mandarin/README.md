@@ -19,7 +19,8 @@
 + http://www.reddit.com/r/ChineseLanguage/comments/3ah7xv/using_the_kindle_to_learn_chinese_effectively_how
 + https://resources.allsetlearning.com/chinese/grammar/
 + https://findchinesename.com - FindChineseName: native-style Chinese names (not transliterations) with pinyin and meaning
-+ 
++ [HSKBase](https://hskbase.com/) - Free HSK 3.0 & HSK 2.0 sample papers, full 16,000-word vocabulary reference with pinyin and examples, and browser-based Chinese study tools (HSK Text Checker, Pinyin Converter, Anki Word Extractor).
+
 ## Colors
 
 + https://www.reddit.com/r/Chinese/comments/4hy7g4/chinese_colour_wheel_i_made/
